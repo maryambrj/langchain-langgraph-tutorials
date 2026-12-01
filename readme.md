@@ -8,6 +8,10 @@ Part 1: <a href="https://colab.research.google.com/drive/1IwRz9NSRXB7jXWHlyI5LQE
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
 </a>
 
+Part 2: <a href="https://colab.research.google.com/drive/1Tbw920CIAkIQWxcj7rVhmUZKGCWcvq_G#scrollTo=006b3dd724af" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
 > **New to AI Agents, LangChain, or LangGraph?** Start with our 2-minute visual primer: **[`intro_crash_course.md`](intro_crash_course.md)**.
 
 This two-part hands-on workshop introduces students, researchers, and developers to building AI applications and autonomous agents using **LangChain** and **LangGraph**.
